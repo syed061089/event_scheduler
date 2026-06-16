@@ -8,13 +8,17 @@ Quick start (development, Windows PowerShell):
 python -m venv .venv;
 .\.venv\Scripts\activate;
 pip install -r requirements.txt;
-# Use default SQLite for local dev; to use MySQL, update DATABASES in settings.py
+# NOTE: This project is configured to use MySQL locally. Ensure MySQL is running
+# and the `event_management` database exists (see "Local MySQL setup" below).
 python event_management_project/manage.py migrate;
 python event_management_project/manage.py runserver
 ```
 
 Notes:
-- The production design uses MySQL. For local development we default to SQLite for simplicity.
+- The project requires MySQL for both development and production. Follow the
+	"Local MySQL setup (optional)" section below to run MySQL locally (native
+	install or Docker) and create the `event_management` database before running
+	migrations.
 - See `docs/` for architecture, implementation phases, and design notes.
 
 Local MySQL setup (optional)
