@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework>=3.14
+python-dateutil>=2.8
+pytz
+celery>=5.0
+redis
+mysqlclient  # optional for MySQL; install if using MySQL
+prometheus_client
+drf-spectacular
